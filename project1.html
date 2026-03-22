@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Layout</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; }
+        body { display: flex; flex-direction: column; min-height: 50vh; padding: 15px; gap: 15px; background: #b4a7a7; }
+        .box { display: flex; align-items: center; justify-content: center; border-radius: 15px; border: 2px solid #5a6673; font-size: 2rem; color: #e21b1b; }
+        .navbar { background: #61c6b1; height: 60px; }
+        .middle { display: flex; flex: 1; gap: 15px; }
+        .sidebar { background: #deb0cc; width: 10%; }
+        .main { background: #27c0c4; flex: 10; }
+        .footer-wrapper { position: relative; }
+        .footer { background: #e6dab3; height: 40px; }
+        .logo { background: #7cc0d8; width: 80px; height: 80px; border-radius: 50%; position: absolute; right: 30px; top: -25px; font-size: 1.2rem; border: 2px solid #5a6673; display: flex; align-items: center; justify-content: center; color: #2b5d7d; }
+    </style>
+</head>
+<body>
+    <nav class="box navbar">Navbar</nav>
+    <div class="middle">
+        <aside class="box sidebar">Left</aside>
+        <main class="box main">Main</main>
+        <aside class="box sidebar">Right</aside>
+    </div>
+    <div class="footer-wrapper">
+        <footer class="box footer">Footer</footer>
+        <div class="logo">Logo</div>
+    </div>
+</body>
+</html>
